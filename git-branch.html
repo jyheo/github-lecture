@@ -414,23 +414,23 @@ Dropped refs/stash@{0} (ecab01f27fc7a47b8a1994e400e4cb48ba49f195)
 </li>
 </ul>
 </section>
-</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="24" data-marpit-fragments="9" data-paginate="true" data-header="Git Branch" data-background-color="#fff" data-theme="my-theme" data-heading-divider="2" lang="en-US" data-marpit-pagination="24" style="--paginate:true;--header:Git Branch;--background-color:#fff;--theme:my-theme;--heading-divider:2;background-color:#fff;background-image:none;" data-marpit-pagination-total="29">
+</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="24" data-paginate="true" data-header="Git Branch" data-background-color="#fff" data-theme="my-theme" data-heading-divider="2" lang="en-US" data-marpit-pagination="24" style="--paginate:true;--header:Git Branch;--background-color:#fff;--theme:my-theme;--heading-divider:2;background-color:#fff;background-image:none;" data-marpit-pagination-total="29">
 <header>Git Branch</header>
 <h2 id="git-worktree">Git Worktree</h2>
 <ul>
-<li data-marpit-fragment="1">하나의 저장소(<code>.git</code>)를 공유하면서 <strong>여러 브랜치를 서로 다른 폴더에 동시에 열어두는 기능</strong></li>
-<li data-marpit-fragment="2"><strong>언제 쓰면 좋을까?</strong>
+<li>하나의 저장소(<code>.git</code>)를 공유하면서 <strong>여러 브랜치를 서로 다른 폴더에 동시에 열어두는 기능</strong></li>
+<li><strong>언제 쓰면 좋을까?</strong>
 <ul>
-<li data-marpit-fragment="3">작업 중인 내용을 <code>stash</code> 하거나 임시 커밋하지 않고, 급한 버그 수정(hotfix)을 바로 해야 할 때</li>
-<li data-marpit-fragment="4">두 개의 브랜치를 동시에 띄워두고 비교하거나 테스트해야 할 때</li>
-<li data-marpit-fragment="5">여러 기능 개발을 병렬로 진행할 때 (예: 터미널/에디터 창을 두 개 열어 동시 작업)</li>
-<li data-marpit-fragment="6">AI 코딩 에이전트에게 서로 다른 브랜치 작업을 동시에 맡기는 워크플로우</li>
+<li>작업 중인 내용을 <code>stash</code> 하거나 임시 커밋하지 않고, 급한 버그 수정(hotfix)을 바로 해야 할 때</li>
+<li>두 개의 브랜치를 동시에 띄워두고 비교하거나 테스트해야 할 때</li>
+<li>여러 기능 개발을 병렬로 진행할 때 (예: 터미널/에디터 창을 두 개 열어 동시 작업)</li>
+<li>AI 코딩 에이전트에게 서로 다른 브랜치 작업을 동시에 맡기는 워크플로우</li>
 </ul>
 </li>
-<li data-marpit-fragment="7"><strong><code>git clone</code> 여러 번 하는 것과 다른 점:</strong>
+<li><strong><code>git clone</code> 여러 번 하는 것과 다른 점:</strong>
 <ul>
-<li data-marpit-fragment="8"><code>.git</code> 이력 저장소를 하나만 공유하므로 <strong>디스크 공간 절약</strong></li>
-<li data-marpit-fragment="9">한쪽에서 만든 커밋이나 브랜치가 다른 worktree에도 <strong>즉시 공유됨</strong></li>
+<li><code>.git</code> 이력 저장소를 하나만 공유하므로 <strong>디스크 공간 절약</strong></li>
+<li>한쪽에서 만든 커밋이나 브랜치가 다른 worktree에도 <strong>즉시 공유됨</strong></li>
 </ul>
 </li>
 </ul>
@@ -460,19 +460,19 @@ Dropped refs/stash@{0} (ecab01f27fc7a47b8a1994e400e4cb48ba49f195)
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-bash">&gt; git worktree remove ../hotfix
 </code></pre>
 </section>
-</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="26" data-marpit-fragments="5" data-paginate="true" data-header="Git Branch" data-background-color="#fff" data-theme="my-theme" data-heading-divider="2" lang="en-US" data-marpit-pagination="26" style="--paginate:true;--header:Git Branch;--background-color:#fff;--theme:my-theme;--heading-divider:2;background-color:#fff;background-image:none;" data-marpit-pagination-total="29">
+</foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="26" data-paginate="true" data-header="Git Branch" data-background-color="#fff" data-theme="my-theme" data-heading-divider="2" lang="en-US" data-marpit-pagination="26" style="--paginate:true;--header:Git Branch;--background-color:#fff;--theme:my-theme;--heading-divider:2;background-color:#fff;background-image:none;" data-marpit-pagination-total="29">
 <header>Git Branch</header>
 <h2 id="git-worktree-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD">Git Worktree 주의사항</h2>
 <ul>
-<li data-marpit-fragment="1"><strong>동일 브랜치 중복 체크아웃 불가</strong>
+<li><strong>동일 브랜치 중복 체크아웃 불가</strong>
 <ul>
-<li data-marpit-fragment="2">이미 <code>main</code> 브랜치가 열려 있는 상태에서 다른 worktree로 또 <code>main</code> 브랜치를 열 수는 없음</li>
-<li data-marpit-fragment="3">(각 worktree는 반드시 <strong>서로 다른 브랜치</strong>를 가리켜야 함)</li>
+<li>이미 <code>main</code> 브랜치가 열려 있는 상태에서 다른 worktree로 또 <code>main</code> 브랜치를 열 수는 없음</li>
+<li>(각 worktree는 반드시 <strong>서로 다른 브랜치</strong>를 가리켜야 함)</li>
 </ul>
 </li>
-<li data-marpit-fragment="4"><strong>폴더를 수동으로 지웠다면?</strong>
+<li><strong>폴더를 수동으로 지웠다면?</strong>
 <ul>
-<li data-marpit-fragment="5"><code>git worktree remove</code> 대신 파일 탐색기에서 폴더를 그냥 지워버렸다면 아래 명령어로 찌꺼기 정보 정리 필요</li>
+<li><code>git worktree remove</code> 대신 파일 탐색기에서 폴더를 그냥 지워버렸다면 아래 명령어로 찌꺼기 정보 정리 필요</li>
 </ul>
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-bash">&gt; git worktree prune
 </code></pre>
