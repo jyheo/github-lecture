@@ -4,7 +4,7 @@ theme: my-theme
 paginate: true
 headingDivider: 2
 header: Git Branch
-footer: git/github - https://github.com/jyheo/github-lecture
+#footer: git/github - https://github.com/jyheo/github-lecture
 backgroundColor: #fff
 ---
 
@@ -54,9 +54,10 @@ backgroundColor: #fff
 
 ## 작업 브랜치 변경
 - 현재 작업 중인 브랜치를 다른 것으로 변경
+    - git switch [브랜치_이름]
     - git checkout [브랜치_이름]
     ```
-    > git checkout testing
+    > git switch testing
     Switched to branch 'testing'
     > git branch
       master
@@ -81,7 +82,7 @@ backgroundColor: #fff
 ## 작업 브랜치 변경
 - 다시 master 브랜치로 변경
     ```
-    > git checkout master
+    > git switch master
     Switched to branch 'master'
     Your branch is up-to-date with 'origin/master'.
     ```
@@ -151,7 +152,7 @@ backgroundColor: #fff
 ## 브랜치&머지 예제
 - Iss53 브랜치를 만들어서 새 기능 추가 작업 상황
     ```
-    > git checkout -b iss53
+    > git switch -c iss53
     Switched to a new branch 'iss53'
     > notepad main.c
     > git commit -a -m "Print hello"
@@ -159,16 +160,16 @@ backgroundColor: #fff
      1 file changed, 5 insertions(+)
     ```
     ![](images/branch-ex1.png)
-- ``` > git checkout -b iss53 ``` 에서 -b 옵션은 branch를 새로 만들면서 변경함
-    - 즉, ``` > git branch iss53 ``` 와 ``` > git checkout iss53 ``` 를 합친 것
+- ``` > git switch -c iss53 ``` 에서 -c 옵션은 branch를 새로 만들면서 변경함
+    - 즉, ``` > git branch iss53 ``` 와 ``` > git switch iss53 ``` 를 합친 것
 
 
 ## 브랜치&머지 예제
 - 제품 버그 수정을 위해 master 브랜치로 변경하고 hotfix 브랜치 생성, 버그 수정
     ```
-    > git checkout master
+    > git switch master
     Switched to branch 'master'
-    > git checkout -b hotfix
+    > git switch -c hotfix
     Switched to a new branch 'hotfix'
     > notepad main.c
     > git commit -a -m "Add return 1"
@@ -181,7 +182,7 @@ backgroundColor: #fff
 ## 브랜치&머지 예제
 - 버그 수정한 hotfix 브랜치를 테스트 완료 후 hotfix 브랜치를 master 브랜치로 머지
     ```
-    > git checkout master
+    > git switch master
     Switched to branch 'master'
     > git merge hotfix
     Updating b117ce3..eaa3e91
@@ -197,7 +198,7 @@ backgroundColor: #fff
     ```
     > git branch -d hotfix           [-d 옵션은 브랜치 삭제]
     Deleted branch hotfix (was eaa3e91).
-    > git checkout iss53
+    > git switch iss53
     Switched to branch 'iss53'
     > notepad main.c
     > git commit -a -m "Print world"
@@ -210,7 +211,7 @@ backgroundColor: #fff
 ## 브랜치&머지 예제
 - 새 기능 추가 iss53 작업을 완료하고 master로 머지 시키기
     ```
-    > git checkout master
+    > git switch master
     Switched to branch 'master'
     > git merge iss53
     Auto-merging main.c
@@ -248,10 +249,10 @@ backgroundColor: #fff
       iss53   2f788e8 return -1
     * master  5d9b98a Merge branch 'iss53'
       testing ac33802 test
-    > git branch –merged               [현재 브랜치에 머지된 것만 보여줌]
+    > git branch -–merged               [현재 브랜치에 머지된 것만 보여줌]
       iss53
     * master
-    > git branch –no-merged            [현재 브랜치에 머지 안된 것만]
+    > git branch -–no-merged            [현재 브랜치에 머지 안된 것만]
       testing
     > git branch -d testing            [머지가 안된 브랜치는 삭제 안됨]
     error: The branch 'testing' is not fully merged.
@@ -276,7 +277,7 @@ backgroundColor: #fff
 ![w:350px](images/branch-commit3.png)![w:400px](images/branch-commit4.png)
 - Rebase
     ```
-    > git checkout testing
+    > git switch testing
     Switched to branch 'testing'
     > git rebase master
     First, rewinding head to replay your work on top of it...							
@@ -288,7 +289,7 @@ backgroundColor: #fff
 ## 브랜치 합치기 Rebase
 - master를 Fast-forward시키면 합치기 끝
     ```
-    > git checkout master
+    > git switch master
     Switched to branch 'master'
     > git merge testing
     Updating f1f2a4c..4e521e3

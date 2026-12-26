@@ -4,7 +4,7 @@ theme: my-theme
 paginate: true
 headingDivider: 2
 header:  Git 원격 저장소
-footer: git/github - https://github.com/jyheo/github-lecture
+#footer: git/github - https://github.com/jyheo/github-lecture
 backgroundColor: #fff
 ---
 
@@ -257,7 +257,7 @@ backgroundColor: #fff
 
 ## git pull --rebase = fetch + rebase
 - merge 대신 rebase를 사용하는 방법
-- git checkout master
+- git switch master
 - git rebase origin/master
 
 
@@ -278,7 +278,7 @@ backgroundColor: #fff
 - 브랜치를 원격지에 올려서 공유하기
 	```
 	> git branch testing                                [로컬 브랜치]
-	> git checkout testing
+	> git switch testing
 	Switched to branch 'testing'
 	> echo "" > testfile
 	> git add testfile
@@ -307,7 +307,7 @@ backgroundColor: #fff
 ## 브랜치 공유 - 원격 저장소 브랜치 로컬로 가져오기
 - 트래킹 브랜치
 	- 원격지의 브랜치로 작업하기
-- ``` > git checkout -b [로컬 브랜치] [원격 브랜치] ```
+- ``` > git switch -c [로컬 브랜치] [원격 브랜치] ```
 	```
 	> git fetch origin         [원격 저장소 내용 최신으로 가져오기]
 	> git branch -a
@@ -316,7 +316,7 @@ backgroundColor: #fff
 	  remotes/origin/master
 	  remotes/origin/new
 	  remotes/origin/testing
-	> git checkout -b testing origin/testing
+	> git switch -c testing origin/testing
 	Branch testing set up to track remote branch testing from origin.
 	Switched to a new branch 'testing'
 	> git branch -vv                [트래킹 브랜치 확인]
@@ -345,7 +345,6 @@ backgroundColor: #fff
     - Pull Request를 요청
 2. 브랜치를 만들고, 브랜치를 main에 merge하기 위해 다른 공동 작업자에게 요청
     - 공동작업자는 코드를 리뷰하고 main에 merge할지 결정
-    - main 브랜치로만 merge됨
 
 ## Github Pull Request
 - 권한이 없는 다른 사용자의 저장소에 변경 요청

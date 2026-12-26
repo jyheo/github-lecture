@@ -4,7 +4,7 @@ theme: my-theme
 paginate: true
 headingDivider: 2
 header: Github Actions
-footer: git/github - https://github.com/jyheo/github-lecture
+#footer: git/github - https://github.com/jyheo/github-lecture
 backgroundColor: #fff
 ---
 

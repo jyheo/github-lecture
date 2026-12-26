@@ -4,7 +4,7 @@ theme: my-theme
 paginate: true
 headingDivider: 2
 header: Git Basic
-footer: git/github - https://github.com/jyheo/github-lecture
+#footer: git/github - https://github.com/jyheo/github-lecture
 backgroundColor: #fff
 ---
 
@@ -53,8 +53,8 @@ backgroundColor: #fff
 ## Git 설치
 - 다운로드: https://git-scm.com/download
 - 리눅스의 경우 배포판에 따라
-	- 데비안 계열: $ sudo apt-get install git-all
-	- Fedora 배포판: $ sudo yum install git-all
+	- 데비안 계열: $ sudo apt install git-all
+	- Fedora 배포판: $ sudo dnf install git-all
 - GUI: git-gui, SourceTree, Git Extensions
 ![](images/git-gui.png) ![](images/sourcetree.png) ![](images/gitextensions.png)
 
@@ -175,8 +175,8 @@ backgroundColor: #fff
 
 ## 변경 이력 저장하기(기존 파일)
 - staged에서 committed로 변경
-	- 변경된 파일과 커맨트가 로컬 저장소에 저장됨
-- git commit 또는 git commit -m “커맨트”
+	- 변경된 파일과 커멘트가 로컬 저장소에 저장됨
+- git commit 또는 git commit -m “커멘트”
 	```
 	> git commit -m "Add some string"
 	[master 4e50a68] Add some string
@@ -210,7 +210,7 @@ backgroundColor: #fff
 	create mode 100644 newfile2
 	```
 
-## 변경 이력 저장하기(파일 일부만 스태이징)
+## 변경 이력 저장하기(파일 일부만 스테이징)
 - stage에 파일 변경 부분 확인하면서 일부분만 올리기
 	- ``` > git add -p ```
 	```
@@ -229,7 +229,7 @@ backgroundColor: #fff
 	```
 	- y: 이 hunk를 추가, n: 추가하지 않음, q: 종료, ?: 도움말
 
-## 변경 이력 저장하기(파일 일부만 스태이징)
+## 변경 이력 저장하기(파일 일부만 스테이징)
 - GUI를 쓰면 좀 더 편리하게 할 수 있음(예: Git Extensions)
 	![w:800](images/stage-by-line.png)
 
@@ -248,7 +248,7 @@ backgroundColor: #fff
 ## 변경 이력 저장하기
 - ``` > git diff ```
 	- Modified 파일의 변경된 부분을 보여줌
-- ``` > git diff –staged ```
+- ``` > git diff --staged ```
 	- Staged 파일의 변경된 부분을 보여줌
 - ``` .gitignore ```
 	- git이 자동으로 tracked하지 않을 파일들을 지정
@@ -336,7 +336,7 @@ backgroundColor: #fff
 
 ## Tagging
 - 태깅 – 태그 달기
-	- Annotated Tag: 태거 이름, 이메일, 날짜, 커맨트 등을 함께 저장, -a 옵션 사용
+	- Annotated Tag: 태거 이름, 이메일, 날짜, 커멘트 등을 함께 저장, -a 옵션 사용
 	- Lightweight Tag: 단순 태깅
 	- ``` > git tag [-a] [태그 이름] [기타 옵션] ```
 	```

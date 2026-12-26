@@ -4,7 +4,7 @@ theme: my-theme
 paginate: true
 headingDivider: 2
 header: <소프트웨어 자유와 혁신: 오픈소스 개념과 라이선스>
-footer: git/github - https://github.com/jyheo/github-lecture
+#footer: git/github - https://github.com/jyheo/github-lecture
 backgroundColor: #dbc2d7ff
 ---
 
