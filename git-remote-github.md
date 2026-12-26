@@ -177,6 +177,7 @@ backgroundColor: #fff
     - git의 user.name, user.email과는 전혀 관련 없음!
     - Personal Access Token - Github의 사용자 설정에서 생성
         - https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
+        - 윈도우에서는 브라우저를 통한 로그인을 하는 경우도 있음.
 - git push할 때 원격 이름을 생략하면 default는 origin
 - git push할 때 로컬 브랜치 이름을 생략하면 현재 로컬 브랜치
     - 앞의 예에서는 로컬 브랜치 master를 원격 origin/master 브랜치로 push함
