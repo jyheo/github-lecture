@@ -55,7 +55,7 @@ backgroundColor: #fff
 - 리눅스의 경우 배포판에 따라
 	- 데비안 계열: $ sudo apt install git-all
 	- Fedora 배포판: $ sudo dnf install git-all
-- GUI: git-gui, SourceTree, Git Extensions
+- GUI: git-gui, SourceTree, Git Extensions, VS Code, Github Desktop
 ![](images/git-gui.png) ![](images/sourcetree.png) ![](images/gitextensions.png)
 
 
@@ -356,43 +356,16 @@ backgroundColor: #fff
 - 정보를 전달할 수 있도록, 간결하게
 - 써야할 내용이 정리가 잘 안된다면, 여러 건의 변경이나 버그 픽스가 섞여 있는 것임
 	- 이런 경우에 git add -p나 git add -e 로 commit할 내용을 줄여서 staged로 할 수 있음
-
-
-## Write a Good Commit Message
-
-```txt
-Capitalized, short (50 chars or less) summary
-
-More detailed explanatory text, if necessary.  Wrap it to about 72
-characters or so. In some contexts, the first line is treated as the
-subject of an email and the rest of the text as the body. The blank
-line separating the summary from the body is critical (unless you omit
-the body entirely); tools like rebase can get confused if you run the
-two together.
-
-Write your commit message in the imperative: "Fix bug" and not "Fixed bug"
- or "Fixes bug." This convention matches up with commit messages generated
-by commands like git merge and git revert.
-
-Further paragraphs come after blank lines.
- - Bullet points are okay, too
- - Typically a hyphen or asterisk is used for the bullet, followed by a single space,    with blank 
-   lines in between, but conventions vary here
-
-Issue: [#365](https://link/to/issue/365)
-```
-- 출처: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
-
-
-## Write a Good Commit Message
-
-- 제목과 본문을 한 줄 띄워 분리하기
-- 제목은 영문 기준 50자 이내로
-- 제목 첫글자를 대문자로
-- 제목 끝에 . 금지
-- 제목은 명령조로
-- 본문은 영문 기준 72자마다 줄 바꾸기
-- 본문은 어떻게보다 무엇을, 왜에 맞춰 작성하기
+- 커밋 메시지 컨벤션 (오픈소스에서 많이 사용하는 방법)
+	```
+	type: 제목
+	
+	[본문]
+	```
+	- feat: add user login button
+	- fix: resolve null pointer error on startup
+	- type에는 feat, fix, docs, refactor 등이 있음
+	- https://www.conventionalcommits.org/
 
 
 ## 실습
