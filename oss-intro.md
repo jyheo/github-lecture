@@ -119,7 +119,7 @@ backgroundColor: #dbc2d7ff
 ## 오픈소스 소프트웨어 정의
 - 단순 소스 공개가 OSS는 아님
 - Free Redistribution
-	- 무료
+	- 자유로운 재배포
 - Source Code
 	- 소스 접근 가능, 컴파일 가능, 프로그래머가 이해/수정 가능한 형태
 - Derived Works (파생물)
@@ -160,11 +160,11 @@ backgroundColor: #dbc2d7ff
 	- 지금은 Git이 대세!
 - 이슈 트래커
 	- 개발자, 사용자들의 의사소통(기능 요청, 버그 보고 등)
-	- bugtrackers, mailling list, IRC
+	- bugtrackers, mailing list, IRC
 - 코드 리뷰 시스템
 	- Gerrit, Rhodecode, Gitlab
 - CI/CD(Continuous Integration/Continuous Delivery)
-	- Travis-CI, Jenkins, Github Actions
+	- Github Actions, Jenkins
 
 
 ## 소프트웨어 라이선스
@@ -175,7 +175,7 @@ backgroundColor: #dbc2d7ff
 - 저작자(Author) vs. 사용권(License),저작권자
 
 ## OSS License
-- 공개SW포탈
+- 공개SW포털
 	- www.oss.kr
 - 오픈소스SW 라이선스 종합정보시스템
 	- https://www.olis.or.kr
@@ -203,14 +203,17 @@ backgroundColor: #dbc2d7ff
 - GPL
 	- Copyleft, 파생물/수정 사항 공개 의무
 	- 명시적 특허 사용 허락 (3.0부터)
-- LGPL
-	- LGPL로 된 라이브러리를 사용한 경우 공개 의무가 없음
+- LGPL (Lesser GPL)
+	- LGPL로 된 라이브러리를 동적 링크로 사용한 경우 공개 의무가 없음
+	- 라이브러리 자체를 수정하거나 정적 링크로 연결해서 쓰면 공개 의무 있음
+- AGPL (Affero GPL)
+	- AGPL은 네트워크(웹)를 통해 서비스만 해도 소스 공개 의무가 발생
 - MIT
 	- Copyleft나 수정 사항 공개 등의 의무가 없음
 - Apache 2.0
 	- Copyleft나 수정 사항 공개 등의 의무가 없음
 	- 명시적 특허 사용 허락
-- MIT(90% 이상)와 Apache 2.0이 가장 많이 사용됨
+- MIT가 가장 많이 사용되고 GPL, Apache 2.0 등이 뒤를 이음
 
 ## OSS License
 ![w:750px](images/oss_license_trends.png)
@@ -227,6 +230,9 @@ backgroundColor: #dbc2d7ff
 
 
 ## OSS 찾기
+- Github
+	- https://github.com
+	- Stars, Forks
 - Black Duck Open Hub
 	- https://www.openhub.net
 - Free Open Source Software
@@ -235,13 +241,11 @@ backgroundColor: #dbc2d7ff
 	- https://en.wikipedia.org/wiki/List_of_free_and_open-source_software_packages
 
 
-## Black Duck Open Hub
-![](images/blackduck2.png)
-
-
 ## 기업에서 OSS 사용 현황
 - 절반 이상의 소프트웨어 회사가 OSS 사용
 	- 절반 가까운 회사가 OSS에 대한 정책(검증, 변경 추적, 취약점 파악 등) 부재
+		- Log4j 사태 같은 오픈소스 보안 취약점 발생 사례
+		- SBOM(Software Bill of Materials) 사용 권장
 - 회사가 개발자에게 OSS 기여 권장
 	- 상당 수 회사가 풀타임 OSS 개발자 있음
 - OSS 기여 이유
@@ -261,7 +265,7 @@ backgroundColor: #dbc2d7ff
 가중치 공개	| X	| O	| O | O
 소스 코드 공개	| X	| Δ	| Δ	| O
 학습 데이터 공개	| X	| X| 	X	| O
-예	| GPT-4, Gemini 2.5 | Llama 4, Gemma 3 | DeepSeek R1, Qwen(Alibaba)	| Bloom AI
+예	| Gemini | Llama 4, Gemma 3 | DeepSeek R1, Qwen(Alibaba)	| Bloom AI
 
 
 # 감사합니다. <br/> Q&A
