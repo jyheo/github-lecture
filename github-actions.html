@@ -51,7 +51,7 @@
 <header>Github Actions</header>
 <h2 id="github-actions-1">Github Actions</h2>
 <ul>
-<li>Gihub에서 제공하는 CI/CD 플랫폼</li>
+<li>Github에서 제공하는 CI/CD 플랫폼</li>
 <li>빌드, 테스트, 배포를 자동화하는 workflow를 만들어 사용</li>
 <li>예를 들어, 저장소(repository)로 push 할 때마다 빌드와 테스트하는 workflow를 동작시킴</li>
 <li>workflow를 Github에서 제공하는 리눅스, 윈도우, MacOS 가상 머신에서 동작시키거나 자신의 데이터 센터나 다른 클라우드에서도 동작 가능</li>
@@ -184,7 +184,7 @@
 </li>
 <li>on: 트리거 이벤트 정의
 <ul>
-<li>push, 특정 브랜치나 경로에 대한 push로 한정도 가능</li>
+<li>push, 특정 브렌치나 경로에 대한 push로 한정도 가능</li>
 </ul>
 </li>
 <li>jobs: job 정의 시작</li>
@@ -606,12 +606,12 @@
       <span class="hljs-bullet">-</span> <span class="hljs-string">labeled</span>  <span class="hljs-comment"># 이슈에 레이블 붙인 경우</span>
 </code></pre>
 </li>
-<li>특정 브랜치에 따라 workflow 트리거, 또는 제외<pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-yml"><span class="hljs-attr">on:</span>
+<li>특정 브렌치에 따라 workflow 트리거, 또는 제외<pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-yml"><span class="hljs-attr">on:</span>
   <span class="hljs-attr">push:</span>
     <span class="hljs-attr">branches:</span>
       <span class="hljs-bullet">-</span> <span class="hljs-string">main</span>     <span class="hljs-comment"># main 브렌치</span>
-      <span class="hljs-bullet">-</span> <span class="hljs-string">&#x27;releases/**&#x27;</span>   <span class="hljs-comment"># release/ 로시작하는 브렌치</span>
-      <span class="hljs-bullet">-</span> <span class="hljs-string">&#x27;!releases/**-alpha&#x27;</span>  <span class="hljs-comment"># release/로 시작하고 -alpha로 끝나는 브렌치는 제외</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">&#x27;releases/**&#x27;</span>   <span class="hljs-comment"># releases/ 로시작하는 브렌치</span>
+      <span class="hljs-bullet">-</span> <span class="hljs-string">&#x27;!releases/**-alpha&#x27;</span>  <span class="hljs-comment"># releases/로 시작하고 -alpha로 끝나는 브렌치는 제외</span>
 </code></pre>
 </li>
 <li>특정 path, tag에 대해서 필터링할 수도 있음</li>
@@ -682,7 +682,7 @@
 <h2 id="exercise-3">Exercise 3</h2>
 <ul>
 <li>input으로 문자열 2개를 받은 후 두 문자열을 결합하여 output으로 내보내는 reusable workflow를 만든다.</li>
-<li>특정 브랜치(release)에 대해 push가 있을 때, 앞에서 만든 reusable workflow를 실행한다.
+<li>특정 브렌치(release)에 대해 push가 있을 때, 앞에서 만든 reusable workflow를 실행한다.
 <ul>
 <li>이때 input으로 문자열 2개를 준다. (Hello, World)</li>
 <li>output은 echo로 화면 출력한다.</li>
@@ -695,9 +695,9 @@
 <h2 id="cache-dependency">Cache dependency</h2>
 <ul>
 <li>자주 재사용되는 파일을 캐싱하여 실행 시간을 단축</li>
-<li>Cache는 일반적으로 변하지 않는, 빌드에 필요한 dependecy 등을 저장하기 위한 것</li>
+<li>Cache는 일반적으로 변하지 않는, 빌드에 필요한 dependency 등을 저장하기 위한 것</li>
 <li>비교) Artifact는 실행 결과로 생기는 바이너리 또는 로그와 같이 변경되는 내용을 저장하기 위한 것</li>
-<li>key 에 해당하는 cache가 있으면 복구하고 없으면, job 종류 후 새로 cache를 생성</li>
+<li>key 에 해당하는 cache가 있으면 복구하고 없으면, job 종료 후 새로 cache를 생성</li>
 </ul>
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-yml"><span class="hljs-attr">steps:</span>
   <span class="hljs-bullet">-</span> <span class="hljs-attr">name:</span> <span class="hljs-string">Cache</span> <span class="hljs-string">Gradle</span> <span class="hljs-string">packages</span>
@@ -801,7 +801,7 @@
 <ul>
 <li>Jobs.&lt;job_id&gt;.strategy.matrix
 <ul>
-<li>matrx에서 정의한 변수의 모든 조합에 대해 해당 job을 수행, (최대 256개)</li>
+<li>matrix에서 정의한 변수의 모든 조합에 대해 해당 job을 수행, (최대 256개)</li>
 </ul>
 </li>
 </ul>
