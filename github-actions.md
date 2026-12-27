@@ -29,7 +29,7 @@ backgroundColor: #fff
     - (설치형) Jenkins
 
 ## Github Actions
-- Gihub에서 제공하는 CI/CD 플랫폼
+- Github에서 제공하는 CI/CD 플랫폼
 - 빌드, 테스트, 배포를 자동화하는 workflow를 만들어 사용
 - 예를 들어, 저장소(repository)로 push 할 때마다 빌드와 테스트하는 workflow를 동작시킴
 - workflow를 Github에서 제공하는 리눅스, 윈도우, MacOS 가상 머신에서 동작시키거나 자신의 데이터 센터나 다른 클라우드에서도 동작 가능
@@ -114,7 +114,7 @@ jobs:
 - run-name: 실행 중인 workflow 이름, 저장소의 Actions 탭에 표시됨
     - github.actor 는 workflow 트리거시킨 사용자 이름
 - on: 트리거 이벤트 정의
-    - push, 특정 브랜치나 경로에 대한 push로 한정도 가능
+    - push, 특정 브렌치나 경로에 대한 push로 한정도 가능
 - jobs: job 정의 시작
 - check-bats-version: job 이름 정의
     - runs-on : runner 지정
@@ -416,14 +416,14 @@ jobs:
         - opened   # 이슈가 새로 오픈
         - labeled  # 이슈에 레이블 붙인 경우
   ```
-- 특정 브랜치에 따라 workflow 트리거, 또는 제외
+- 특정 브렌치에 따라 workflow 트리거, 또는 제외
   ```yml
   on:
     push:
       branches:
         - main     # main 브렌치
-        - 'releases/**'   # release/ 로시작하는 브렌치
-        - '!releases/**-alpha'  # release/로 시작하고 -alpha로 끝나는 브렌치는 제외
+        - 'releases/**'   # releases/ 로시작하는 브렌치
+        - '!releases/**-alpha'  # releases/로 시작하고 -alpha로 끝나는 브렌치는 제외
   ```
 - 특정 path, tag에 대해서 필터링할 수도 있음
 
@@ -481,16 +481,16 @@ jobs:
 
 ## Exercise 3
 - input으로 문자열 2개를 받은 후 두 문자열을 결합하여 output으로 내보내는 reusable workflow를 만든다.
-- 특정 브랜치(release)에 대해 push가 있을 때, 앞에서 만든 reusable workflow를 실행한다.
+- 특정 브렌치(release)에 대해 push가 있을 때, 앞에서 만든 reusable workflow를 실행한다.
   - 이때 input으로 문자열 2개를 준다. (Hello, World)
   - output은 echo로 화면 출력한다.
 
 
 ## Cache dependency
 - 자주 재사용되는 파일을 캐싱하여 실행 시간을 단축
-- Cache는 일반적으로 변하지 않는, 빌드에 필요한 dependecy 등을 저장하기 위한 것
+- Cache는 일반적으로 변하지 않는, 빌드에 필요한 dependency 등을 저장하기 위한 것
 - 비교) Artifact는 실행 결과로 생기는 바이너리 또는 로그와 같이 변경되는 내용을 저장하기 위한 것
-- key 에 해당하는 cache가 있으면 복구하고 없으면, job 종류 후 새로 cache를 생성
+- key 에 해당하는 cache가 있으면 복구하고 없으면, job 종료 후 새로 cache를 생성
 ```yml
 steps:
   - name: Cache Gradle packages
@@ -573,7 +573,7 @@ jobs:
 
 ## Jobs 활용 - matrix 전략
 - Jobs.<job_id>.strategy.matrix
-  - matrx에서 정의한 변수의 모든 조합에 대해 해당 job을 수행, (최대 256개)
+  - matrix에서 정의한 변수의 모든 조합에 대해 해당 job을 수행, (최대 256개)
 ```yml
 jobs:
   example_matrix:
